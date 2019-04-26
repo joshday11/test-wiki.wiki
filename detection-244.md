@@ -29,8 +29,11 @@ Detects something
 
 ### ATT&CK
 
-* T1211
-* T1047
+#### [T1211: Exploitation for Defense Evasion](https://attack.mitre.org/techniques/T1211/)
+##### Tactic: Defense Evasion
+
+#### [T1047: Windows Management Instrumentation](https://attack.mitre.org/techniques/T1047/)
+##### Tactic: Execution
 
 ### NIST
 
