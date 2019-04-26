@@ -40,8 +40,10 @@ PR.AC4, PR.AT-2, PR.PT-3, PR.DS-1, DA.AE-2, PR.MA-1
 
 ### Search
 
+```
 | rest /services/authentication/users 
 | `some_other_search`
+```
 
 
 ### Time Range
@@ -80,5 +82,7 @@ Description: User has done bad things.
 Security Domain: Audit
 Severity: Medium
 Drill Down Name: Bad thing detected for $user$
-Drill Down Search:
+Drill Down Search:  
+```
 | some_drill_down search here
+```
