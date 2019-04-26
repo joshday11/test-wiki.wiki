@@ -88,7 +88,7 @@ Description: User has done bad things.
 Security Domain: Audit  
 Severity: Medium  
 Drill Down Name: Bad thing detected for $user$  
-Drill Down Search:  
+Drill Down Search:
 ```
 | some_drill_down search here
 ```
