@@ -30,7 +30,7 @@ Detects something
 ### ATT&CK
 
 #### [T1078: Valid Accounts](https://attack.mitre.org/techniques/T1078/)
-##### Tactic: Defense Evasion, Persistence, Privilege Escalation, Initial Access
+##### Tactic: Defense Evasion, Persistence, Initial Access
 
 #### [T1199: Trusted Relationship](https://attack.mitre.org/techniques/T1199/)
 ##### Tactic: Initial Access
